@@ -1,4 +1,4 @@
-# Chantal Dejesus — Business Intelligence Analyst
+# Chantal Dejesus — Business Intelligence Analyst \ Data Analyst
 
 Focused on turning operational data into reliable reporting and clear decisions.
 

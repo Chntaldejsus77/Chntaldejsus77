@@ -1,12 +1,15 @@
-\# Chantal D — Business Intelligence Analyst 
+# Chantal Dejesus — Business Intelligence Analyst
 
-Focused on turning operational data into reliable reporting and clear decisions. 
+Focused on turning operational data into reliable reporting and clear decisions.
 
-\## Tools \& Focus Areas - \*\*Reporting:\*\* Power BI, Tableau, Excel - \*\*Data \& Modeling:\*\* SQL, data preparation, KPI design - \*\*Domains:\*\* Revenue operations, forecasting, retention 
+## Tools \& Focus Areas - **Reporting:** Power BI, Tableau, Excel - **Data \& Modeling:** SQL, data preparation, KPI design - **Domains:** Revenue operations, forecasting, retention
 
-\## Selected Projects 
+## Selected Projects
 
-1\. \*\*Executive KPI Tracker\*\* — Monthly margin and variance reporting. 
+1. **Executive KPI Tracker** — Monthly margin and variance reporting.
+2. **Customer Retention Analysis** — Cohort trends and churn drivers.
 
-2\. \*\*Customer Retention Analysis\*\* — Cohort trends and churn drivers. 
+
+
+12345
 
